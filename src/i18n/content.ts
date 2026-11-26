@@ -28,7 +28,7 @@ const fr = {
     line1: 'Ingénieur.',
     line2: 'Fondateur.',
     sub: '15 ans de PHP, directeur technique adjoint chez Intrapole / EventSoft, et depuis 2026, ma propre startup : Echody.',
-    chips: ['PHP · Symfony', 'React', 'DevOps', 'Lead produit', 'IA · Claude'],
+    chips: ['PHP · Symfony', 'TypeScript · React', 'Rust', 'DevOps', 'Lead produit', 'IA · Claude'],
   },
   projects: {
     echody: {
@@ -52,18 +52,25 @@ const fr = {
   skills: {
     title: 'Ce que je sais faire',
     items: [
-      { t: 'Back-end PHP', d: '15 ans de PHP, de l’applicatif legacy à Symfony 8 et API Platform. Du code qui tient en production.' },
+      { t: 'Back-end PHP', d: '15 ans de PHP, de l’applicatif legacy à Symfony 8 et API Platform. Du code qui tient en production, et un profiler maison pour savoir pourquoi il rame.' },
+      { t: 'Web & mobile', d: 'TypeScript, React et Node côté front comme côté serveur, Capacitor pour les apps iOS et Android.' },
+      { t: 'Bas niveau & temps réel', d: 'Rust, réseau QUIC, encodage vidéo matériel : du streaming de bureau basse latence écrit de zéro.' },
+      { t: 'DevOps & infra', d: 'Docker, CI/CD GitHub Actions, Proxmox, auto-hébergement. J’aime que ce que je livre tourne tout seul.' },
+      { t: 'IA appliquée', d: 'Agents de développement au quotidien, serveurs MCP, intégrations LLM, bridge Symfony AI pour Mistral.' },
       { t: 'Produit & équipe', d: 'Lead d’app, Product Owner (CSPO), habitué à faire avancer une équipe de devs en Scrum, et 4 ans mentor Product Manager chez OpenClassrooms.' },
-      { t: 'DevOps & infra', d: 'Docker, CI/CD GitHub Actions, Proxmox, déploiements. J’aime que ce que je livre tourne tout seul.' },
-      { t: 'IA appliquée', d: 'Agents de développement, intégrations LLM, bridge Symfony AI pour Mistral. L’IA au service du produit.' },
     ],
   },
   oss: {
-    title: 'En open source',
+    title: 'Projets perso & open source',
     items: [
-      { t: 'cao', d: 'Caisse à outils : compose son environnement local à partir de workspaces cloisonnés, secrets chiffrés compris.', tag: 'Go', href: 'https://github.com/ValentinAUCLERC/cao' },
-      { t: 'Symfony AI × Mistral', d: 'Bridge Symfony AI pour l’API Mistral Conversations.', tag: 'PHP', href: 'https://github.com/ValentinAUCLERC/BridgeMistalConversation' },
-    ],
+      { t: 'Remote', d: 'Streaming de bureau et de jeu basse latence fait maison, à la Parsec : capture d’écran, encodage NVENC, QUIC, décodage matériel, traversée de NAT.', tag: 'Rust', status: 'Site en ligne', href: 'https://remote.valentin.auclerc.fr' },
+      { t: 'Cendre', d: 'Profiler PHP auto-hébergé : call graph, requêtes SQL, timeline, comparaison avant/après et budgets de performance qui font échouer la CI.', tag: 'PHP · Symfony', status: 'MVP en cours' },
+      { t: 'Atlas', d: 'Interface web multi-appareils pour mon agent IA auto-hébergé : conversations, revue de PR, consoles SSH et coffre de secrets.', tag: 'TypeScript · React', status: 'Usage perso' },
+      { t: 'atera-mcp', d: 'Serveur MCP pour l’API Atera (RMM/PSA) : tickets, parc, alertes, contrats, en lecture seule par défaut. Publié sur npm.', tag: 'TypeScript', status: 'Open source', href: 'https://github.com/ValentinAUCLERC/atera-mcp' },
+      { t: 'Bǐjì 笔记', d: 'Prise de notes pour mes cours de chinois, au clavier et au stylet : saisie pinyin, reconnaissance d’écriture, enregistrement du cours, hors ligne.', tag: 'JavaScript', status: 'Site en ligne', href: 'https://valentinauclerc.github.io/biji/' },
+      { t: 'cao', d: 'Caisse à outils : compose son environnement local à partir de workspaces cloisonnés, secrets chiffrés compris.', tag: 'Go', status: 'Open source', href: 'https://github.com/ValentinAUCLERC/cao' },
+      { t: 'Symfony AI × Mistral', d: 'Bridge Symfony AI pour l’API Mistral Conversations.', tag: 'PHP', status: 'Open source', href: 'https://github.com/ValentinAUCLERC/BridgeMistalConversation' },
+    ] as { t: string; d: string; tag: string; status: string; href?: string }[],
   },
   path: {
     title: 'Parcours',
@@ -94,7 +101,7 @@ const en: typeof fr = {
     line1: 'Engineer.',
     line2: 'Founder.',
     sub: '15 years of PHP, deputy CTO at Intrapole / EventSoft, and since 2026, my own startup: Echody.',
-    chips: ['PHP · Symfony', 'React', 'DevOps', 'Product lead', 'AI · Claude'],
+    chips: ['PHP · Symfony', 'TypeScript · React', 'Rust', 'DevOps', 'Product lead', 'AI · Claude'],
   },
   projects: {
     echody: {
@@ -117,17 +124,24 @@ const en: typeof fr = {
   skills: {
     title: 'What I do',
     items: [
-      { t: 'PHP back-end', d: '15 years of PHP, from legacy apps to Symfony 8 and API Platform. Code that holds up in production.' },
+      { t: 'PHP back-end', d: '15 years of PHP, from legacy apps to Symfony 8 and API Platform. Code that holds up in production, and a home-made profiler to find out why it’s slow.' },
+      { t: 'Web & mobile', d: 'TypeScript, React and Node on both the front and the server, Capacitor for iOS and Android apps.' },
+      { t: 'Low-level & real-time', d: 'Rust, QUIC networking, hardware video encoding: low-latency desktop streaming written from scratch.' },
+      { t: 'DevOps & infra', d: 'Docker, GitHub Actions CI/CD, Proxmox, self-hosting. I like what I ship to run on its own.' },
+      { t: 'Applied AI', d: 'Coding agents every day, MCP servers, LLM integrations, a Symfony AI bridge for Mistral.' },
       { t: 'Product & team', d: 'App lead, Product Owner (CSPO), used to moving a dev team forward with Scrum, and 4 years as a Product Manager mentor at OpenClassrooms.' },
-      { t: 'DevOps & infra', d: 'Docker, GitHub Actions CI/CD, Proxmox, deployments. I like what I ship to run on its own.' },
-      { t: 'Applied AI', d: 'Coding agents, LLM integrations, a Symfony AI bridge for Mistral. AI in service of the product.' },
     ],
   },
   oss: {
-    title: 'Open source',
+    title: 'Side projects & open source',
     items: [
-      { t: 'cao', d: 'A toolbox to compose your local setup from isolated workspaces, encrypted secrets included.', tag: 'Go', href: 'https://github.com/ValentinAUCLERC/cao' },
-      { t: 'Symfony AI × Mistral', d: 'Symfony AI bridge for the Mistral Conversations API.', tag: 'PHP', href: 'https://github.com/ValentinAUCLERC/BridgeMistalConversation' },
+      { t: 'Remote', d: 'Home-made low-latency desktop and game streaming, Parsec-style: screen capture, NVENC encoding, QUIC, hardware decoding, NAT traversal.', tag: 'Rust', status: 'Live site', href: 'https://remote.valentin.auclerc.fr/en/' },
+      { t: 'Cendre', d: 'Self-hosted PHP profiler: call graph, SQL queries, timeline, before/after comparison and performance budgets that fail the CI.', tag: 'PHP · Symfony', status: 'MVP in progress' },
+      { t: 'Atlas', d: 'Multi-device web interface for my self-hosted AI agent: conversations, PR review, SSH consoles and a secrets vault.', tag: 'TypeScript · React', status: 'Personal use' },
+      { t: 'atera-mcp', d: 'MCP server for the Atera RMM/PSA API: tickets, devices, alerts, contracts, read-only by default. Published on npm.', tag: 'TypeScript', status: 'Open source', href: 'https://github.com/ValentinAUCLERC/atera-mcp' },
+      { t: 'Bǐjì 笔记', d: 'Note-taking for my Chinese classes, with keyboard and stylus: pinyin input, handwriting recognition, class recording, works offline.', tag: 'JavaScript', status: 'Live site', href: 'https://valentinauclerc.github.io/biji/' },
+      { t: 'cao', d: 'A toolbox to compose your local setup from isolated workspaces, encrypted secrets included.', tag: 'Go', status: 'Open source', href: 'https://github.com/ValentinAUCLERC/cao' },
+      { t: 'Symfony AI × Mistral', d: 'Symfony AI bridge for the Mistral Conversations API.', tag: 'PHP', status: 'Open source', href: 'https://github.com/ValentinAUCLERC/BridgeMistalConversation' },
     ],
   },
   path: {

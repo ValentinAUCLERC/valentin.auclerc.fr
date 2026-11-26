@@ -79,13 +79,16 @@ const year = new Date().getFullYear();
   <section class="oss wrap">
     <h2 class="section-title">{c.oss.title}</h2>
     <div class="grid">
-      {c.oss.items.map((o) => (
-        <a class="repo" href={o.href} rel="noopener">
-          <span class="tag">{o.tag}</span>
-          <h3>{o.t} <span aria-hidden="true">↗</span></h3>
-          <p>{o.d}</p>
-        </a>
-      ))}
+      {c.oss.items.map((o, i) => {
+        const Tag = o.href ? 'a' : 'div';
+        return (
+          <Tag class:list={['repo', { first: i === 0, link: !!o.href }]} href={o.href} rel={o.href ? 'noopener' : undefined}>
+            <span class="meta"><span class="tag">{o.tag}</span><span class="status">{o.status}</span></span>
+            <h3>{o.t} {o.href && <span aria-hidden="true">↗</span>}</h3>
+            <p>{o.d}</p>
+          </Tag>
+        );
+      })}
     </div>
   </section>
 
@@ -217,7 +220,7 @@ const year = new Date().getFullYear();
     margin: 0 0 28px;
   }
   .skills { margin-top: 112px; }
-  .skills .grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 28px; }
+  .skills .grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 36px 28px; }
   .skill { border-top: 2px solid var(--ink); padding-top: 16px; }
   .num { font-family: var(--display); color: var(--blue); font-weight: 700; }
   .skill h3 { font-family: var(--display); font-size: 22px; margin: 6px 0 8px; }
@@ -230,8 +233,11 @@ const year = new Date().getFullYear();
     background: #fff; border: 1px solid var(--line); border-radius: 22px; padding: 22px 24px;
     transition: transform .15s ease, box-shadow .15s ease;
   }
-  .repo:hover { transform: translateY(-3px); box-shadow: 0 16px 36px rgba(11, 21, 51, .08); }
+  .repo.first { grid-column: 1 / -1; }
+  .repo.link:hover { transform: translateY(-3px); box-shadow: 0 16px 36px rgba(11, 21, 51, .08); }
+  .repo .meta { display: flex; justify-content: space-between; align-items: center; gap: 12px; }
   .repo .tag { font-size: 12px; font-weight: 700; color: var(--blue); background: var(--blue-soft); border-radius: 999px; padding: 3px 10px; }
+  .repo .status { font-size: 12px; font-weight: 600; color: var(--muted); }
   .repo h3 { font-family: var(--display); font-size: 21px; margin: 12px 0 6px; }
   .repo p { margin: 0; color: var(--muted); font-size: 15px; }
 
