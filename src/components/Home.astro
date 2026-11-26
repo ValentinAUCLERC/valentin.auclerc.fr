@@ -55,9 +55,9 @@ const year = new Date().getFullYear();
           <a class="cta" href={site.monEventsoft.appStore} rel="noopener">App Store →</a>
         </div>
       </div>
-      <div class="shot visual">
-        <div class="poster">
-          <img src="/images/mon-eventsoft.webp" alt={lang === 'fr' ? "Visuel de l'application Mon EventSoft" : 'Mon EventSoft app visual'} width="720" height="1280" loading="eager" />
+      <div class="shot">
+        <div class="phone">
+          <img src="/images/mon-eventsoft-planning.jpg" alt={lang === 'fr' ? 'Planning de la semaine dans Mon EventSoft, missions de plusieurs employeurs' : 'Weekly schedule in Mon EventSoft, with jobs from several employers'} width="600" height="1298" loading="eager" />
         </div>
       </div>
     </article>
@@ -78,11 +78,29 @@ const year = new Date().getFullYear();
 
   <section class="oss wrap">
     <h2 class="section-title">{c.oss.title}</h2>
-    <div class="grid">
-      {c.oss.items.map((o, i) => {
+    <div class="showcase">
+      {c.oss.featured.map((o) => {
         const Tag = o.href ? 'a' : 'div';
         return (
-          <Tag class:list={['repo', { first: i === 0, link: !!o.href }]} href={o.href} rel={o.href ? 'noopener' : undefined}>
+          <Tag class:list={['feat', { link: !!o.href }]} href={o.href} rel={o.href ? 'noopener' : undefined}>
+            <div class="screen">
+              <span class="bar" aria-hidden="true"><i></i><i></i><i></i></span>
+              <img src={o.img} alt={o.alt} width="1200" height={o.h} loading="lazy" decoding="async" />
+            </div>
+            <div class="feat-body">
+              <span class="meta"><span class="tag">{o.tag}</span><span class="status">{o.status}</span></span>
+              <h3>{o.t} {o.href && <span aria-hidden="true">↗</span>}</h3>
+              <p>{o.d}</p>
+            </div>
+          </Tag>
+        );
+      })}
+    </div>
+    <div class="grid">
+      {c.oss.items.map((o) => {
+        const Tag = o.href ? 'a' : 'div';
+        return (
+          <Tag class:list={['repo', { link: !!o.href }]} href={o.href} rel={o.href ? 'noopener' : undefined}>
             <span class="meta"><span class="tag">{o.tag}</span><span class="status">{o.status}</span></span>
             <h3>{o.t} {o.href && <span aria-hidden="true">↗</span>}</h3>
             <p>{o.d}</p>
@@ -208,10 +226,6 @@ const year = new Date().getFullYear();
     align-self: flex-start;
   }
   .phone img { width: 100%; height: auto; }
-  .shot.visual { padding-top: 24px; }
-  .shot.visual .poster { width: 290px; height: 100%; border-radius: 26px 26px 0 0; overflow: hidden; box-shadow: 0 30px 60px rgba(11, 21, 51, .22); }
-  .shot.visual img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 52%; }
-
   /* ---------- Sections ---------- */
   .section-title {
     font-family: var(--display);
@@ -220,24 +234,38 @@ const year = new Date().getFullYear();
     margin: 0 0 28px;
   }
   .skills { margin-top: 112px; }
-  .skills .grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 36px 28px; }
-  .skill { border-top: 2px solid var(--ink); padding-top: 16px; }
+  .skills .grid { display: grid; grid-template-columns: repeat(6, 1fr); gap: 36px 28px; }
+  .skill { grid-column: span 2; border-top: 2px solid var(--ink); padding-top: 16px; }
+  .skill:nth-child(n + 4) { grid-column: span 3; }
   .num { font-family: var(--display); color: var(--blue); font-weight: 700; }
   .skill h3 { font-family: var(--display); font-size: 22px; margin: 6px 0 8px; }
   .skill p { margin: 0; color: var(--muted); font-size: 15px; }
 
   .oss { margin-top: 96px; }
-  .oss .grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 18px; }
+  .oss .grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 18px; margin-top: 18px; }
+  .showcase { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
+  .feat {
+    display: flex; flex-direction: column; text-decoration: none; color: inherit;
+    background: #fff; border: 1px solid var(--line); border-radius: 22px; overflow: hidden;
+    transition: transform .15s ease, box-shadow .15s ease;
+  }
+  .feat.link:hover { transform: translateY(-3px); box-shadow: 0 16px 36px rgba(11, 21, 51, .1); }
+  .screen { background: linear-gradient(180deg, #eef3ff, #f7f9fe); padding: 18px 18px 0; }
+  .screen .bar { display: flex; gap: 5px; padding: 7px 10px; background: #e3e8f2; border-radius: 10px 10px 0 0; }
+  .screen .bar i { width: 7px; height: 7px; border-radius: 50%; background: #c3cbdb; }
+  .screen img { display: block; width: 100%; height: auto; aspect-ratio: 16 / 10; object-fit: cover; object-position: 0 0; box-shadow: 0 12px 30px rgba(11, 21, 51, .14); }
+  .feat-body { padding: 18px 22px 22px; }
+  .feat h3 { font-family: var(--display); font-size: 21px; margin: 12px 0 6px; }
+  .feat p { margin: 0; color: var(--muted); font-size: 15px; }
   .repo {
     display: block; text-decoration: none;
     background: #fff; border: 1px solid var(--line); border-radius: 22px; padding: 22px 24px;
     transition: transform .15s ease, box-shadow .15s ease;
   }
-  .repo.first { grid-column: 1 / -1; }
   .repo.link:hover { transform: translateY(-3px); box-shadow: 0 16px 36px rgba(11, 21, 51, .08); }
-  .repo .meta { display: flex; justify-content: space-between; align-items: center; gap: 12px; }
-  .repo .tag { font-size: 12px; font-weight: 700; color: var(--blue); background: var(--blue-soft); border-radius: 999px; padding: 3px 10px; }
-  .repo .status { font-size: 12px; font-weight: 600; color: var(--muted); }
+  .meta { display: flex; justify-content: space-between; align-items: center; gap: 12px; }
+  .tag { font-size: 12px; font-weight: 700; color: var(--blue); background: var(--blue-soft); border-radius: 999px; padding: 3px 10px; }
+  .status { font-size: 12px; font-weight: 600; color: var(--muted); }
   .repo h3 { font-family: var(--display); font-size: 21px; margin: 12px 0 6px; }
   .repo p { margin: 0; color: var(--muted); font-size: 15px; }
 
@@ -278,6 +306,8 @@ const year = new Date().getFullYear();
   @media (max-width: 900px) {
     .projects { grid-template-columns: 1fr; }
     .skills .grid { grid-template-columns: 1fr 1fr; }
+    .skill, .skill:nth-child(n + 4) { grid-column: auto; }
+    .showcase { grid-template-columns: 1fr; }
     .oss .grid { grid-template-columns: 1fr; }
   }
   @media (max-width: 640px) {
