@@ -78,7 +78,7 @@ const fr = {
     items: [
       { y: '2026 →', t: 'Fondateur · Echody', d: 'Ma startup, développée sous mon EIRL.' },
       {
-        y: '2025 →',
+        y: '2024 →',
         t: 'Directeur technique adjoint · Intrapole / EventSoft',
         d: 'Chez l’éditeur d’EventSoft, le logiciel de gestion du personnel de l’événementiel.',
         bullets: [
@@ -87,7 +87,7 @@ const fr = {
           { k: 'IA & outillage', d: 'hub IA interne, serveurs MCP, automatisations GitHub et YouTrack (déploiement par branche, releases).' },
         ],
       },
-      { y: '2021 – 2025', t: 'Chef de projet & Product Owner · Intrapole / EventSoft', d: 'Product Owner en mission chez un client d’EventSoft.' },
+      { y: '2021 – 2024', t: 'Chef de projet & Product Owner · Intrapole / EventSoft', d: 'Product Owner en mission chez un client d’EventSoft.' },
       { y: '2021 – 2025', t: 'Mentor Product Manager · OpenClassrooms', d: 'En indépendant : accompagnement d’étudiants de la formation Product Manager, des récits utilisateurs à la planification de sprints.' },
       { y: '2017 – 2021', t: 'Administrateur SI & Product Owner · Groupe Partnaire', d: 'Orléans. Product Owner d’une équipe Scrum : analyse des besoins utilisateurs, espace personnel Partnaire. Arrivé en stage, chargé de mission SI.' },
     ] as { y: string; t: string; d: string; bullets?: { k: string; d: string }[] }[],
@@ -161,7 +161,7 @@ const en: typeof fr = {
     items: [
       { y: '2026 →', t: 'Founder · Echody', d: 'My startup, run through my own company.' },
       {
-        y: '2025 →',
+        y: '2024 →',
         t: 'Deputy CTO · Intrapole / EventSoft',
         d: 'At the publisher of EventSoft, the staff management software for the events industry.',
         bullets: [
@@ -170,7 +170,7 @@ const en: typeof fr = {
           { k: 'AI & tooling', d: 'internal AI hub, MCP servers, GitHub and YouTrack automation (per-branch deployments, releases).' },
         ],
       },
-      { y: '2021 – 2025', t: 'Project manager & Product Owner · Intrapole / EventSoft', d: 'Product Owner on assignment at an EventSoft customer.' },
+      { y: '2021 – 2024', t: 'Project manager & Product Owner · Intrapole / EventSoft', d: 'Product Owner on assignment at an EventSoft customer.' },
       { y: '2021 – 2025', t: 'Product Manager mentor · OpenClassrooms', d: 'Freelance: mentoring students of the Product Manager program, from user stories to sprint planning.' },
       { y: '2017 – 2021', t: 'IS administrator & Product Owner · Groupe Partnaire', d: 'Orléans. Product Owner of a Scrum team: user needs analysis, the Partnaire customer portal. Started as an IS intern.' },
     ],
