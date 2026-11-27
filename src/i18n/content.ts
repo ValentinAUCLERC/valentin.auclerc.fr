@@ -20,15 +20,15 @@ const fr = {
   meta: {
     title: 'Valentin Auclerc · Ingénieur logiciel & fondateur d’Echody',
     description:
-      'Ingénieur logiciel, 15 ans de PHP, directeur technique adjoint chez Intrapole / EventSoft et fondateur d’Echody, le carnet de voyage à partager.',
+      'Ingénieur logiciel, PHP depuis 2008, directeur technique adjoint chez Intrapole / EventSoft et fondateur d’Echody, le carnet de voyage à partager.',
   },
   nav: { projects: 'Projets', skills: 'Savoir-faire', path: 'Parcours', contact: 'Contact', switch: 'EN', switchHref: '/en/' },
   hero: {
     hello: 'Bonjour 👋 moi c’est Valentin.',
     line1: 'Ingénieur.',
     line2: 'Fondateur.',
-    sub: '15 ans de PHP, directeur technique adjoint chez Intrapole / EventSoft, et depuis 2026, ma propre startup : Echody.',
-    chips: ['PHP · Symfony', 'TypeScript · React', 'DevOps', 'Lead produit', 'IA · Claude'],
+    sub: 'PHP depuis 2008, en pro depuis 2017. Directeur technique adjoint chez Intrapole / EventSoft, et depuis 2026, ma propre startup : Echody.',
+    chips: ['PHP · Symfony', 'TypeScript · React', 'DevOps', 'Direction technique', 'IA · Claude'],
   },
   projects: {
     echody: {
@@ -44,7 +44,7 @@ const fr = {
       kicker: 'Lead produit & tech · EventSoft',
       title: 'Mon EventSoft',
       text: 'L’app des vacataires de l’événementiel : planning, disponibilités, émargement, contrats. Une seule app pour tous leurs employeurs.',
-      detail: 'J’en suis le lead et le responsable.',
+      detail: 'Je l’ai conçue et je la pilote, du produit à la mise en prod.',
       stack: ['iOS', 'Android', '1 k+ téléchargements'],
       cta: 'Voir sur Google Play',
     },
@@ -52,11 +52,11 @@ const fr = {
   skills: {
     title: 'Ce que je sais faire',
     items: [
-      { t: 'Back-end PHP', d: '15 ans de PHP, de l’applicatif legacy à Symfony 8 et API Platform. Du code qui tient en production, et un profiler maison pour savoir pourquoi il rame.' },
+      { t: 'Back-end PHP', d: 'PHP depuis le collège, en pro depuis 2017 : de l’applicatif legacy à Symfony 8 et API Platform. Du code qui tient en production, et un profiler maison pour savoir pourquoi il rame.' },
       { t: 'Web & mobile', d: 'TypeScript, React et Node côté front comme côté serveur, Capacitor pour les apps iOS et Android.' },
       { t: 'DevOps & infra', d: 'Docker, CI/CD GitHub Actions, Proxmox, auto-hébergement. J’aime que ce que je livre tourne tout seul.' },
       { t: 'IA appliquée', d: 'Agents de développement au quotidien, serveurs MCP, intégrations LLM, bridge Symfony AI pour Mistral.' },
-      { t: 'Produit & équipe', d: 'Lead d’app, Product Owner (CSPO), habitué à faire avancer une équipe de devs en Scrum, et 4 ans mentor Product Manager chez OpenClassrooms.' },
+      { t: 'Produit & équipe', d: 'Directeur technique adjoint, Product Owner (CSPO), habitué à faire avancer une équipe de devs en Scrum, et 4 ans mentor Product Manager chez OpenClassrooms.' },
     ],
   },
   oss: {
@@ -77,10 +77,20 @@ const fr = {
     title: 'Parcours',
     items: [
       { y: '2026 →', t: 'Fondateur · Echody', d: 'Ma startup, développée sous mon EIRL.' },
-      { y: '2021 →', t: 'Directeur technique adjoint · Intrapole / EventSoft', d: 'Lead et responsable de l’app Mon EventSoft.' },
+      {
+        y: '2025 →',
+        t: 'Directeur technique adjoint · Intrapole / EventSoft',
+        d: 'Chez l’éditeur d’EventSoft, le logiciel de gestion du personnel de l’événementiel.',
+        bullets: [
+          { k: 'Produit', d: 'je conçois et pilote Mon EventSoft (iOS / Android) de bout en bout, et je fais évoluer le cœur PHP d’EventSoft et son API.' },
+          { k: 'Infra & run', d: 'production sur Kubernetes et Docker, CI/CD GitHub Actions et runners self-hosted, qualité de code et supervision.' },
+          { k: 'IA & outillage', d: 'hub IA interne, serveurs MCP, automatisations GitHub et YouTrack (déploiement par branche, releases).' },
+        ],
+      },
+      { y: '2021 – 2025', t: 'Chef de projet & Product Owner · Intrapole / EventSoft', d: 'Product Owner en mission chez un client d’EventSoft.' },
       { y: '2021 – 2025', t: 'Mentor Product Manager · OpenClassrooms', d: 'En indépendant : accompagnement d’étudiants de la formation Product Manager, des récits utilisateurs à la planification de sprints.' },
       { y: '2017 – 2021', t: 'Administrateur SI & Product Owner · Groupe Partnaire', d: 'Orléans. Product Owner d’une équipe Scrum : analyse des besoins utilisateurs, espace personnel Partnaire. Arrivé en stage, chargé de mission SI.' },
-    ],
+    ] as { y: string; t: string; d: string; bullets?: { k: string; d: string }[] }[],
   },
   contact: {
     title: 'On en parle ?',
@@ -94,15 +104,15 @@ const en: typeof fr = {
   meta: {
     title: 'Valentin Auclerc · Software engineer & founder of Echody',
     description:
-      'Software engineer with 15 years of PHP, deputy CTO at Intrapole / EventSoft and founder of Echody, the travel journal you share.',
+      'Software engineer writing PHP since 2008, deputy CTO at Intrapole / EventSoft and founder of Echody, the travel journal you share.',
   },
   nav: { projects: 'Projects', skills: 'Skills', path: 'Experience', contact: 'Contact', switch: 'FR', switchHref: '/' },
   hero: {
     hello: 'Hi 👋 I’m Valentin.',
     line1: 'Engineer.',
     line2: 'Founder.',
-    sub: '15 years of PHP, deputy CTO at Intrapole / EventSoft, and since 2026, my own startup: Echody.',
-    chips: ['PHP · Symfony', 'TypeScript · React', 'DevOps', 'Product lead', 'AI · Claude'],
+    sub: 'PHP since 2008, professionally since 2017. Deputy CTO at Intrapole / EventSoft, and since 2026, my own startup: Echody.',
+    chips: ['PHP · Symfony', 'TypeScript · React', 'DevOps', 'Tech leadership', 'AI · Claude'],
   },
   projects: {
     echody: {
@@ -117,7 +127,7 @@ const en: typeof fr = {
       kicker: 'Product & tech lead · EventSoft',
       title: 'Mon EventSoft',
       text: 'The app for event-industry staff: schedule, availability, digital sign-off, contracts. One app for all their employers.',
-      detail: 'I am its lead and owner.',
+      detail: 'I designed it and I run it, from product to production.',
       stack: ['iOS', 'Android', '1k+ downloads'],
       cta: 'See on Google Play',
     },
@@ -125,11 +135,11 @@ const en: typeof fr = {
   skills: {
     title: 'What I do',
     items: [
-      { t: 'PHP back-end', d: '15 years of PHP, from legacy apps to Symfony 8 and API Platform. Code that holds up in production, and a home-made profiler to find out why it’s slow.' },
+      { t: 'PHP back-end', d: 'PHP since middle school, professionally since 2017: from legacy apps to Symfony 8 and API Platform. Code that holds up in production, and a home-made profiler to find out why it’s slow.' },
       { t: 'Web & mobile', d: 'TypeScript, React and Node on both the front and the server, Capacitor for iOS and Android apps.' },
       { t: 'DevOps & infra', d: 'Docker, GitHub Actions CI/CD, Proxmox, self-hosting. I like what I ship to run on its own.' },
       { t: 'Applied AI', d: 'Coding agents every day, MCP servers, LLM integrations, a Symfony AI bridge for Mistral.' },
-      { t: 'Product & team', d: 'App lead, Product Owner (CSPO), used to moving a dev team forward with Scrum, and 4 years as a Product Manager mentor at OpenClassrooms.' },
+      { t: 'Product & team', d: 'Deputy CTO, Product Owner (CSPO), used to moving a dev team forward with Scrum, and 4 years as a Product Manager mentor at OpenClassrooms.' },
     ],
   },
   oss: {
@@ -150,7 +160,17 @@ const en: typeof fr = {
     title: 'Experience',
     items: [
       { y: '2026 →', t: 'Founder · Echody', d: 'My startup, run through my own company.' },
-      { y: '2021 →', t: 'Deputy CTO · Intrapole / EventSoft', d: 'Lead and owner of the Mon EventSoft app.' },
+      {
+        y: '2025 →',
+        t: 'Deputy CTO · Intrapole / EventSoft',
+        d: 'At the publisher of EventSoft, the staff management software for the events industry.',
+        bullets: [
+          { k: 'Product', d: 'I design and run Mon EventSoft (iOS / Android) end to end, and I evolve the EventSoft PHP core and its API.' },
+          { k: 'Infra & ops', d: 'production on Kubernetes and Docker, GitHub Actions CI/CD with self-hosted runners, code quality and monitoring.' },
+          { k: 'AI & tooling', d: 'internal AI hub, MCP servers, GitHub and YouTrack automation (per-branch deployments, releases).' },
+        ],
+      },
+      { y: '2021 – 2025', t: 'Project manager & Product Owner · Intrapole / EventSoft', d: 'Product Owner on assignment at an EventSoft customer.' },
       { y: '2021 – 2025', t: 'Product Manager mentor · OpenClassrooms', d: 'Freelance: mentoring students of the Product Manager program, from user stories to sprint planning.' },
       { y: '2017 – 2021', t: 'IS administrator & Product Owner · Groupe Partnaire', d: 'Orléans. Product Owner of a Scrum team: user needs analysis, the Partnaire customer portal. Started as an IS intern.' },
     ],

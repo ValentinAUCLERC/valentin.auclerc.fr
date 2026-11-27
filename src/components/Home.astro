@@ -116,7 +116,14 @@ const year = new Date().getFullYear();
       {c.path.items.map((p) => (
         <li>
           <span class="y">{p.y}</span>
-          <div><h3>{p.t}</h3><p>{p.d}</p></div>
+          <div>
+            <h3>{p.t}</h3><p>{p.d}</p>
+            {p.bullets && (
+              <ul class="pillars">
+                {p.bullets.map((b) => <li><strong>{b.k}</strong>{c.lang === 'fr' ? ' : ' : ': '}{b.d}</li>)}
+              </ul>
+            )}
+          </div>
         </li>
       ))}
     </ol>
@@ -275,6 +282,10 @@ const year = new Date().getFullYear();
   .path .y { font-family: var(--display); font-weight: 700; color: var(--blue); }
   .path h3 { margin: 0 0 2px; font-size: 19px; }
   .path p { margin: 0; color: var(--muted); font-size: 15px; }
+  .path .pillars { list-style: none; margin: 12px 0 0; padding: 0; display: grid; gap: 8px; }
+  .path .pillars li { display: block; position: relative; padding: 0 0 0 16px; border: 0; color: var(--muted); font-size: 15px; }
+  .path .pillars li::before { content: ''; position: absolute; left: 0; top: .62em; width: 6px; height: 6px; border-radius: 50%; background: var(--blue); }
+  .path .pillars strong { color: var(--ink); font-weight: 600; }
 
   .contact { margin-top: 104px; }
   .contact .box {
