@@ -64,7 +64,7 @@ const fr = {
     featured: [
       { t: 'Remote', d: 'Streaming de bureau et de jeu fait maison, à la Parsec : capture, encodage matériel, QUIC, traversée de NAT. Un projet d’apprentissage, utilisé au quotidien.', tag: 'Rust', status: 'Site en ligne', href: 'https://remote.valentin.auclerc.fr', img: '/images/remote.webp', h: 750, alt: 'Site de Remote : 8 ms de latence affichés dans le panneau de stats' },
       { t: 'Atlas', d: 'Interface web multi-appareils pour mon agent IA auto-hébergé : conversations, revue de PR, consoles SSH et coffre de secrets.', tag: 'TypeScript · React', status: 'Usage perso', img: '/images/atlas.webp', h: 750, alt: 'Atlas : liste des conversations et réponse de l’agent avec tableau et commande' },
-      { t: 'Bǐjì 笔记', d: 'Prise de notes pour mes cours de chinois, au clavier et au stylet : saisie pinyin, tons en couleur, enregistrement du cours, hors ligne.', tag: 'JavaScript', status: 'Site en ligne', href: 'https://valentinauclerc.github.io/biji/', img: '/images/biji.webp', h: 750, alt: 'Bǐjì : un cours avec le pinyin au-dessus des caractères et un tableau de vocabulaire' },
+      { t: 'Bǐjì 笔记', d: 'Prise de notes pour mes cours de chinois, au clavier et au stylet : saisie pinyin, tons en couleur, enregistrement du cours, hors ligne.', tag: 'JavaScript', status: 'Site en ligne', href: 'https://biji.valentin.auclerc.fr/', img: '/images/biji.webp', h: 750, alt: 'Bǐjì : un cours avec le pinyin au-dessus des caractères et un tableau de vocabulaire' },
     ] as { t: string; d: string; tag: string; status: string; href?: string; img: string; h: number; alt: string }[],
     items: [
       { t: 'Cendre', d: 'Profiler PHP auto-hébergé : call graph, requêtes SQL, timeline, comparaison avant/après et budgets de performance qui font échouer la CI.', tag: 'PHP · Symfony', status: 'MVP en cours' },
@@ -147,7 +147,7 @@ const en: typeof fr = {
     featured: [
       { t: 'Remote', d: 'Home-made desktop and game streaming, Parsec-style: capture, hardware encoding, QUIC, NAT traversal. A learning project I use every day.', tag: 'Rust', status: 'Live site', href: 'https://remote.valentin.auclerc.fr/en/', img: '/images/remote.webp', h: 750, alt: 'Remote website: 8 ms latency shown in the stats panel' },
       { t: 'Atlas', d: 'Multi-device web interface for my self-hosted AI agent: conversations, PR review, SSH consoles and a secrets vault.', tag: 'TypeScript · React', status: 'Personal use', img: '/images/atlas.webp', h: 750, alt: 'Atlas: conversation list and an agent answer with a table and a command' },
-      { t: 'Bǐjì 笔记', d: 'Note-taking for my Chinese classes, with keyboard and stylus: pinyin input, colour-coded tones, class recording, works offline.', tag: 'JavaScript', status: 'Live site', href: 'https://valentinauclerc.github.io/biji/', img: '/images/biji.webp', h: 750, alt: 'Bǐjì: a lesson with pinyin above the characters and a vocabulary table' },
+      { t: 'Bǐjì 笔记', d: 'Note-taking for my Chinese classes, with keyboard and stylus: pinyin input, colour-coded tones, class recording, works offline.', tag: 'JavaScript', status: 'Live site', href: 'https://biji.valentin.auclerc.fr/', img: '/images/biji.webp', h: 750, alt: 'Bǐjì: a lesson with pinyin above the characters and a vocabulary table' },
     ],
     items: [
       { t: 'Cendre', d: 'Self-hosted PHP profiler: call graph, SQL queries, timeline, before/after comparison and performance budgets that fail the CI.', tag: 'PHP · Symfony', status: 'MVP in progress' },
