@@ -60,7 +60,7 @@ const fr = {
       { t: 'Back-end PHP', d: 'PHP depuis le collège, en pro depuis 2017 : de l’applicatif legacy à Symfony 8 et API Platform. Du code qui tient en production, et un profiler maison pour savoir pourquoi il rame.' },
       { t: 'Web & mobile', d: 'TypeScript, React et Node côté front comme côté serveur, Capacitor pour les apps iOS et Android.' },
       { t: 'DevOps & infra', d: 'Docker, CI/CD GitHub Actions, Proxmox, auto-hébergement. J’aime que ce que je livre tourne tout seul.' },
-      { t: 'IA appliquée', d: 'Agents de développement au quotidien, serveurs MCP, intégrations LLM, bridge Symfony AI pour Mistral.' },
+      { t: 'IA appliquée', d: 'Agents de développement au quotidien, serveurs MCP, intégrations LLM.' },
       { t: 'Produit & équipe', d: 'Directeur technique adjoint, Product Owner (CSPO), habitué à faire avancer une équipe de devs en Scrum, et 4 ans mentor Product Manager chez OpenClassrooms.' },
     ],
   },
@@ -75,7 +75,6 @@ const fr = {
       { t: 'Cendre', d: 'Profiler PHP auto-hébergé : call graph, requêtes SQL, timeline, comparaison avant/après et budgets de performance qui font échouer la CI.', tag: 'PHP · Symfony', status: 'MVP en cours' },
       { t: 'Serveurs MCP', d: 'Pour brancher un agent IA sur des outils métier : supervision et tickets (Atera), prise en main à distance (ScreenConnect), factures et compta (iPaidThat). Lecture seule par défaut, publiés sur npm.', tag: 'TypeScript', status: 'Open source', links: mcp },
       { t: 'cao', d: 'Caisse à outils : compose son environnement local à partir de workspaces cloisonnés, secrets chiffrés compris.', tag: 'Go', status: 'Open source', href: 'https://github.com/ValentinAUCLERC/cao' },
-      { t: 'Symfony AI × Mistral', d: 'Bridge Symfony AI pour l’API Mistral Conversations.', tag: 'PHP', status: 'Open source', href: 'https://github.com/ValentinAUCLERC/BridgeMistalConversation' },
     ] as { t: string; d: string; tag: string; status: string; href?: string; links?: { label: string; href: string }[] }[],
   },
   path: {
@@ -143,7 +142,7 @@ const en: typeof fr = {
       { t: 'PHP back-end', d: 'PHP since middle school, professionally since 2017: from legacy apps to Symfony 8 and API Platform. Code that holds up in production, and a home-made profiler to find out why it’s slow.' },
       { t: 'Web & mobile', d: 'TypeScript, React and Node on both the front and the server, Capacitor for iOS and Android apps.' },
       { t: 'DevOps & infra', d: 'Docker, GitHub Actions CI/CD, Proxmox, self-hosting. I like what I ship to run on its own.' },
-      { t: 'Applied AI', d: 'Coding agents every day, MCP servers, LLM integrations, a Symfony AI bridge for Mistral.' },
+      { t: 'Applied AI', d: 'Coding agents every day, MCP servers, LLM integrations.' },
       { t: 'Product & team', d: 'Deputy CTO, Product Owner (CSPO), used to moving a dev team forward with Scrum, and 4 years as a Product Manager mentor at OpenClassrooms.' },
     ],
   },
@@ -158,7 +157,6 @@ const en: typeof fr = {
       { t: 'Cendre', d: 'Self-hosted PHP profiler: call graph, SQL queries, timeline, before/after comparison and performance budgets that fail the CI.', tag: 'PHP · Symfony', status: 'MVP in progress' },
       { t: 'MCP servers', d: 'Plugging an AI agent into business tools: monitoring and tickets (Atera), remote support (ScreenConnect), invoices and accounting (iPaidThat). Read-only by default, published on npm.', tag: 'TypeScript', status: 'Open source', links: mcp },
       { t: 'cao', d: 'A toolbox to compose your local setup from isolated workspaces, encrypted secrets included.', tag: 'Go', status: 'Open source', href: 'https://github.com/ValentinAUCLERC/cao' },
-      { t: 'Symfony AI × Mistral', d: 'Symfony AI bridge for the Mistral Conversations API.', tag: 'PHP', status: 'Open source', href: 'https://github.com/ValentinAUCLERC/BridgeMistalConversation' },
     ],
   },
   path: {
