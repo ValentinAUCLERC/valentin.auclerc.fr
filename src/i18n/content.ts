@@ -15,6 +15,12 @@ export const site = {
   },
 };
 
+const mcp = [
+  { label: 'atera-mcp', href: 'https://github.com/ValentinAUCLERC/atera-mcp' },
+  { label: 'screenconnect-mcp', href: 'https://github.com/ValentinAUCLERC/screenconnect-mcp' },
+  { label: 'ipaidthat-mcp', href: 'https://github.com/ValentinAUCLERC/ipaidthat-mcp' },
+];
+
 const fr = {
   lang: 'fr',
   meta: {
@@ -35,13 +41,12 @@ const fr = {
       kicker: 'Ma startup · accès anticipé',
       title: 'Echody',
       text: 'Le carnet de voyage à partager, à deux ou entre amis. Chaque souvenir, chaque photo, chaque étape à sa place, sur une carte.',
-      // TODO(valentin) : valider cette ligne (signal utile pour Claude for Startups)
       detail: 'Conçu, développé et opéré en solo, avec Claude comme équipe d’ingénierie.',
       stack: ['Symfony 8', 'API Platform', 'React 19', 'Capacitor'],
       cta: 'Découvrir Echody',
     },
     mes: {
-      kicker: 'Lead produit & tech · EventSoft',
+      kicker: 'Produit & tech · EventSoft',
       title: 'Mon EventSoft',
       text: 'L’app des vacataires de l’événementiel : planning, disponibilités, émargement, contrats. Une seule app pour tous leurs employeurs.',
       detail: 'Je l’ai conçue et je la pilote, du produit à la mise en prod.',
@@ -62,16 +67,16 @@ const fr = {
   oss: {
     title: 'Projets perso & open source',
     featured: [
-      { t: 'Remote', d: 'Streaming de bureau et de jeu fait maison, à la Parsec : capture, encodage matériel, QUIC, traversée de NAT. Un projet d’apprentissage, utilisé au quotidien.', tag: 'Rust', status: 'Site en ligne', href: 'https://remote.valentin.auclerc.fr', img: '/images/remote.webp', h: 750, alt: 'Site de Remote : 8 ms de latence affichés dans le panneau de stats' },
+      { t: 'Remote', d: 'Streaming de bureau et de jeu fait maison, à la Parsec : encodage matériel, QUIC, traversée de NAT, jusqu’à quatre personnes sur le même PC. Serveur Windows, client Windows et Mac. Un projet d’apprentissage, utilisé au quotidien.', tag: 'Rust', status: 'Site en ligne', href: 'https://remote.valentin.auclerc.fr', img: '/images/remote-fr.webp', h: 750, alt: 'Site de Remote : « Ton PC, ailleurs. 8 ms plus tard. » et la fenêtre de l’app avec la liste des ordinateurs' },
       { t: 'Atlas', d: 'Interface web multi-appareils pour mon agent IA auto-hébergé : conversations, revue de PR, consoles SSH et coffre de secrets.', tag: 'TypeScript · React', status: 'Usage perso', img: '/images/atlas.webp', h: 750, alt: 'Atlas : liste des conversations et réponse de l’agent avec tableau et commande' },
       { t: 'Bǐjì 笔记', d: 'Prise de notes pour mes cours de chinois, au clavier et au stylet : saisie pinyin, tons en couleur, enregistrement du cours, hors ligne.', tag: 'JavaScript', status: 'Site en ligne', href: 'https://biji.valentin.auclerc.fr/', img: '/images/biji.webp', h: 750, alt: 'Bǐjì : un cours avec le pinyin au-dessus des caractères et un tableau de vocabulaire' },
     ] as { t: string; d: string; tag: string; status: string; href?: string; img: string; h: number; alt: string }[],
     items: [
       { t: 'Cendre', d: 'Profiler PHP auto-hébergé : call graph, requêtes SQL, timeline, comparaison avant/après et budgets de performance qui font échouer la CI.', tag: 'PHP · Symfony', status: 'MVP en cours' },
-      { t: 'atera-mcp', d: 'Serveur MCP pour l’API Atera (RMM/PSA) : tickets, parc, alertes, contrats, en lecture seule par défaut. Publié sur npm.', tag: 'TypeScript', status: 'Open source', href: 'https://github.com/ValentinAUCLERC/atera-mcp' },
+      { t: 'Serveurs MCP', d: 'Pour brancher un agent IA sur des outils métier : supervision et tickets (Atera), prise en main à distance (ScreenConnect), factures et compta (iPaidThat). Lecture seule par défaut, publiés sur npm.', tag: 'TypeScript', status: 'Open source', links: mcp },
       { t: 'cao', d: 'Caisse à outils : compose son environnement local à partir de workspaces cloisonnés, secrets chiffrés compris.', tag: 'Go', status: 'Open source', href: 'https://github.com/ValentinAUCLERC/cao' },
       { t: 'Symfony AI × Mistral', d: 'Bridge Symfony AI pour l’API Mistral Conversations.', tag: 'PHP', status: 'Open source', href: 'https://github.com/ValentinAUCLERC/BridgeMistalConversation' },
-    ] as { t: string; d: string; tag: string; status: string; href?: string }[],
+    ] as { t: string; d: string; tag: string; status: string; href?: string; links?: { label: string; href: string }[] }[],
   },
   path: {
     title: 'Parcours',
@@ -124,7 +129,7 @@ const en: typeof fr = {
       cta: 'Discover Echody',
     },
     mes: {
-      kicker: 'Product & tech lead · EventSoft',
+      kicker: 'Product & tech · EventSoft',
       title: 'Mon EventSoft',
       text: 'The app for event-industry staff: schedule, availability, digital sign-off, contracts. One app for all their employers.',
       detail: 'I designed it and I run it, from product to production.',
@@ -145,13 +150,13 @@ const en: typeof fr = {
   oss: {
     title: 'Side projects & open source',
     featured: [
-      { t: 'Remote', d: 'Home-made desktop and game streaming, Parsec-style: capture, hardware encoding, QUIC, NAT traversal. A learning project I use every day.', tag: 'Rust', status: 'Live site', href: 'https://remote.valentin.auclerc.fr/en/', img: '/images/remote.webp', h: 750, alt: 'Remote website: 8 ms latency shown in the stats panel' },
+      { t: 'Remote', d: 'Home-made desktop and game streaming, Parsec-style: hardware encoding, QUIC, NAT traversal, up to four people on the same PC. Windows host, Windows and Mac clients. A learning project I use every day.', tag: 'Rust', status: 'Live site', href: 'https://remote.valentin.auclerc.fr/en/', img: '/images/remote-en.webp', h: 750, alt: 'Remote website: “Your PC, elsewhere. 8 ms later.” and the app window listing computers' },
       { t: 'Atlas', d: 'Multi-device web interface for my self-hosted AI agent: conversations, PR review, SSH consoles and a secrets vault.', tag: 'TypeScript · React', status: 'Personal use', img: '/images/atlas.webp', h: 750, alt: 'Atlas: conversation list and an agent answer with a table and a command' },
       { t: 'Bǐjì 笔记', d: 'Note-taking for my Chinese classes, with keyboard and stylus: pinyin input, colour-coded tones, class recording, works offline.', tag: 'JavaScript', status: 'Live site', href: 'https://biji.valentin.auclerc.fr/', img: '/images/biji.webp', h: 750, alt: 'Bǐjì: a lesson with pinyin above the characters and a vocabulary table' },
     ],
     items: [
       { t: 'Cendre', d: 'Self-hosted PHP profiler: call graph, SQL queries, timeline, before/after comparison and performance budgets that fail the CI.', tag: 'PHP · Symfony', status: 'MVP in progress' },
-      { t: 'atera-mcp', d: 'MCP server for the Atera RMM/PSA API: tickets, devices, alerts, contracts, read-only by default. Published on npm.', tag: 'TypeScript', status: 'Open source', href: 'https://github.com/ValentinAUCLERC/atera-mcp' },
+      { t: 'MCP servers', d: 'Plugging an AI agent into business tools: monitoring and tickets (Atera), remote support (ScreenConnect), invoices and accounting (iPaidThat). Read-only by default, published on npm.', tag: 'TypeScript', status: 'Open source', links: mcp },
       { t: 'cao', d: 'A toolbox to compose your local setup from isolated workspaces, encrypted secrets included.', tag: 'Go', status: 'Open source', href: 'https://github.com/ValentinAUCLERC/cao' },
       { t: 'Symfony AI × Mistral', d: 'Symfony AI bridge for the Mistral Conversations API.', tag: 'PHP', status: 'Open source', href: 'https://github.com/ValentinAUCLERC/BridgeMistalConversation' },
     ],

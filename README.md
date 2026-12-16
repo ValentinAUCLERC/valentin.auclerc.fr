@@ -19,5 +19,5 @@ Tout le texte (FR et EN) est dans `src/i18n/content.ts`.
 ## Mise en ligne
 
 1. Repo GitHub public `ValentinAUCLERC/valentin.auclerc.fr`, puis Settings → Pages → Source : **GitHub Actions**
-2. DNS OVH : `valentin  CNAME  valentinauclerc.github.io.`
+2. DNS Cloudflare : `valentin  CNAME  valentinauclerc.github.io.`
 3. Settings → Pages : domaine `valentin.auclerc.fr` (déjà présent dans `public/CNAME`), puis cocher **Enforce HTTPS**

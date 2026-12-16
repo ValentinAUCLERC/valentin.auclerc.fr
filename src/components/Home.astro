@@ -38,7 +38,7 @@ const year = new Date().getFullYear();
       </div>
       <div class="shot">
         <div class="phone">
-          <img src="/images/echody.jpg" alt={lang === 'fr' ? "Page d'accueil d'Echody sur mobile" : 'Echody home page on mobile'} width="600" height="1000" loading="eager" />
+          <img src={`/images/echody-${lang}.jpg`} alt={lang === 'fr' ? "Page d'accueil d'Echody sur mobile" : 'Echody home page on mobile'} width="600" height="1000" loading="eager" />
         </div>
       </div>
     </article>
@@ -104,6 +104,11 @@ const year = new Date().getFullYear();
             <span class="meta"><span class="tag">{o.tag}</span><span class="status">{o.status}</span></span>
             <h3>{o.t} {o.href && <span aria-hidden="true">↗</span>}</h3>
             <p>{o.d}</p>
+            {o.links && (
+              <ul class="sublinks">
+                {o.links.map((l) => <li><a href={l.href} rel="noopener">{l.label} <span aria-hidden="true">↗</span></a></li>)}
+              </ul>
+            )}
           </Tag>
         );
       })}
@@ -275,6 +280,9 @@ const year = new Date().getFullYear();
   .status { font-size: 12px; font-weight: 600; color: var(--muted); }
   .repo h3 { font-family: var(--display); font-size: 21px; margin: 12px 0 6px; }
   .repo p { margin: 0; color: var(--muted); font-size: 15px; }
+  .sublinks { list-style: none; padding: 0; margin: 14px 0 0; display: flex; flex-wrap: wrap; gap: 8px; }
+  .sublinks a { display: inline-block; font-size: 13px; font-weight: 600; color: var(--blue); text-decoration: none; border: 1px solid var(--line); border-radius: 999px; padding: 4px 12px; transition: background .15s ease; }
+  .sublinks a:hover { background: var(--blue-soft); }
 
   .path { margin-top: 96px; }
   .path ol { list-style: none; padding: 0; margin: 0; border-top: 1px solid var(--line); }
